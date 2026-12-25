@@ -1,0 +1,32 @@
+# 毛毛桌面宠物项目（macOS + Windows）
+
+# 大体积构建产物与压缩包（放 GitHub Releases，不入库）
+*.zip
+*.exe
+*.dmg
+*.pkg
+*.app/
+*.app/Contents/Resources/frames/
+*.app.zip
+
+# 构建中间产物
+build/
+build-win/
+out/
+dist/
+stage/
+wheels*/
+winsp*/
+*.log
+*.spec
+
+# macOS / 编辑器
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+venv/
